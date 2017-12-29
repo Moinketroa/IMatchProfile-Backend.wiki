@@ -10,8 +10,8 @@ Connexion
 
 ```json
 {
-"email": "string",
-"password": "string"
+ "email": "string",
+ "password": "string"
 }
 ```
 
@@ -19,6 +19,6 @@ Connexion
 
 ```json
 {
-"token": "string"
+ "token": "string"
 }
 ```
