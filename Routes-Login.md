@@ -10,7 +10,7 @@ Connexion
 
 ```json
 {
- "email": "string",
+ "email": "string-emailFormat",
  "password": "string"
 }
 ```
