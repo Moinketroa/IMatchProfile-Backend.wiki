@@ -1,6 +1,6 @@
 Location [URL-Server]/api/login
 
-# [GET]
+# [POST]
 
 Connexion
 
