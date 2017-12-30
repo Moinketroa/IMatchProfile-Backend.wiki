@@ -1,0 +1,42 @@
+Location [URL-Server]/api/login
+
+# [GET]
+
+Connexion
+
+## Request
+
+### Payload
+
+```json
+{
+ "email": "string",
+ "password": "string"
+}
+```
+
+## Response
+
+### 200 OK
+
+```json
+{
+ "token": "string",
+ "user": {
+    "firstname": "string",
+    "lastname": "string",
+    "email": "string-emailFormat",
+    "photoUrl": "string-urlFormat",
+    "role": "C/M/R",
+    "sub_user_id": 21
+ }
+}
+```
+
+### 400 Bad Request
+
+Erreur dans le payload
+
+### 401 Unauthorized
+
+Mauvais identifiants
