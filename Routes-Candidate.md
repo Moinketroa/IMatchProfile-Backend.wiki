@@ -19,3 +19,28 @@ Inscription Candidat : Ajout d'un candidat
 ```
 
 ## Response
+
+### 201 Created
+
+```json
+{
+ "user_id": 12,
+ "lastname": "string", 
+ "firstname": "string",     
+ "email": "string-emailFormat",
+ "photoUrl": "string-urlFormat",
+ "candidate_id": 45,
+ "description": "",
+ "title": "",
+ "company": "",
+ "visibility": true
+}
+```
+
+### 400 Bad Request
+
+Erreur dans le payload
+
+### 412 Precondition Failed
+
+Email déjà pris
