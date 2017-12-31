@@ -23,6 +23,7 @@ Connexion
 {
  "token": "string",
  "user": {
+    "user_id": 27,
     "firstname": "string",
     "lastname": "string",
     "email": "string-emailFormat",
