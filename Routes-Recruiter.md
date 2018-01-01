@@ -1,4 +1,4 @@
-Location : [URL-server]/api/recruiter
+Location : [URL-server]/api/recruiters
 
 # [POST]
 
