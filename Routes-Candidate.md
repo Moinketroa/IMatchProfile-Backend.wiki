@@ -22,6 +22,8 @@ Inscription Candidat : Ajout d'un candidat
 
 ### 201 Created
 
+Fournit un nouveau token
+
 ```json
 {
  "user_id": 12,
