@@ -20,6 +20,19 @@ Ajout d'une offre de recrutement
 
 ### 201 Created
 
+```json
+{
+    "job": {
+        "jod_id": 9,
+        "description": "string",
+        "recruiter_id": 1,
+        "title": "string",
+        "create_date": "2018-01-16 19:21:26.382"
+    },
+    "token": "string"
+}
+```
+
 ### 400 Bad Request
 
 Erreur dans le payload
