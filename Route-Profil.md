@@ -1,6 +1,6 @@
 Location : [URL-server]/api/profil/{id}
 
-# [POST] //Accessible Users
+# [GET] //Accessible Users
 
 Acceder profil candidat 
 
@@ -16,7 +16,7 @@ Acceder profil candidat
 
 ## Response
 
-### 201 Created
+### 200 OK
 
 Fournit un nouveau token
 
