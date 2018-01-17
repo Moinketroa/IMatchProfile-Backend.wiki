@@ -50,6 +50,6 @@ Fournit un nouveau token
 "institute": "string",
 }
 
-400 Bad Request
+### 400 Bad Request
 
 Erreur dans le payload
