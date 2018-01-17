@@ -66,7 +66,7 @@ Fournit un nouveau token
     "recruiter": {
 		"user_id": 44,
 		"recruiter_id": 1,
-        "lastname": "string"
+        "lastname": "string",
         "firstname": "string",
 		"description": "string",
         "company": "string",
