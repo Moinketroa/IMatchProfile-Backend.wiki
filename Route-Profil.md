@@ -49,3 +49,7 @@ Fournit un nouveau token
 "endDate": "Date",
 "institute": "string",
 }
+
+400 Bad Request
+
+Erreur dans le payload
