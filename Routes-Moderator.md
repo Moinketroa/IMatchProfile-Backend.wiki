@@ -23,10 +23,10 @@ Fournit un nouveau token
     "moderator": {
         "user_id": 48,
         "moderator_id": 1, 
-        "firstname": "domo",
-        "lastname": "modo",
-        "email": "modo@modo.md",
-        "photoUrl": "http://google.fr"
+        "firstname": "string",
+        "lastname": "string",
+        "email": "string-emailFormat",
+        "photoUrl": "string-urlFormat"
     },
     "token": "tokenstring"
 }
