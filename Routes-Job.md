@@ -67,7 +67,7 @@ Récupération de tout les jobs.
    "create_date":"2018-01-16 19:57:36"},
    ...
 }]
-
+```
 # [GET]/{id}
 
 Récupération d'un job.
