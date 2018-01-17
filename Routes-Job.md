@@ -39,7 +39,7 @@ Erreur dans le payload
 
 ### 401 Unauthorized
 
-Token manquant ou expiré regarder le champ error dans la réponse
+Token mauvais, manquant ou expiré. Regarder le champ error dans la réponse
 
 ### 403 Forbidden
 
