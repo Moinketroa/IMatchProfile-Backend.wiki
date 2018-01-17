@@ -85,21 +85,23 @@ Récupération d'un job.
 ## Response
 
 ```json
-[
 {
-"jobId": "ID",
-"recruiter": {
-"recruteurId": "Integer",
-"description": "String",
-"user":{"photoUrl":"String","firstname":"String","role":"String","user_id":Integer,"sub_user_id":Integer,"email":"String","lastname":"String"},
-"company": "String"
-},
-"title": "String",
-"description": "String"
+   "recuiter:{
+      "photoUrl":"http://google.com",
+      "firstname":"recruteur",
+      "user_id":44,
+      "description":"descr",
+      "company":"company",
+      "recruiter_id":1,
+      "email":"recru@recru.re",
+      "lastname":"recruteur"
+   },
+   "jod_id":2,
+   "company":"company",
+   "title":"titlejob",
+   "create_date":"2018-01-15 22:22:22"
 }
-]
 ```
-
 ### 400 Bad Request
 
 Erreur dans le payload
