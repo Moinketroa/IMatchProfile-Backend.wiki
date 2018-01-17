@@ -1,6 +1,6 @@
 Location : [URL-server]/api/jobs
 
-# [POST]
+# [POST] //Non accessible visiteur
 
 Ajout d'une offre de recrutement
 
