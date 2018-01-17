@@ -63,26 +63,26 @@ Ajout d'une offre de recrutement
 ```json
 [
 {
-"jobId": "2",
+"jobId": "Integer",
 "recruiter": {
-"recruteurId": "1",
-"description": "descr",
-"user":{"photoUrl":"http://google.com","firstname":"recruteur","role":"R","user_id":44,"sub_user_id":1,"email":"recru@recru.re","lastname":"recruteur"},
-"company": "company"
+"recruteurId": "Integer",
+"description": "String",
+"user":{"photoUrl":"String","firstname":"String","role":"String","user_id":Integer,"sub_user_id":Integer,"email":"String","lastname":"String"},
+"company": "String"
 },
-"title": "titlejob",
-"description": "pon job"
+"title": "String",
+"description": "String"
 },
 {
-"jobId": "3",
+"jobId": "Integer",
 "recruiter": {
-"recruteurId": "1",
-"description": "descr",
-"user":{"photoUrl":"http://google.com","firstname":"recruteur","role":"R","user_id":44,"sub_user_id":1,"email":"recru@recru.re","lastname":"recruteur"},
-"company": "company"
+"recruteurId": "Integer",
+"description": "String",
+"user":{"photoUrl":"String","firstname":"String","role":"String","user_id":Integer,"sub_user_id":Integer,"email":"String","lastname":"String"},
+"company": "String"
 },
-"title": "nouveau job",
-"description": "nouvelle description"
+"title": "String",
+"description": "String"
 },
 ...
 ]
