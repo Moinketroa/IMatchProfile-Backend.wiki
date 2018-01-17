@@ -1,6 +1,6 @@
 Location : [URL-server]/api/candidates
 
-# [POST]
+# [POST] //Accessible Visiteur
 
 Inscription Candidat : Ajout d'un candidat
 
