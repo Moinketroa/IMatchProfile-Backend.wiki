@@ -103,6 +103,8 @@ Récupération d'un job.
 "description": "String"
 }
 ]
+```
 
-###400 Bad Request
+### 400 Bad Request
+
 Erreur dans le payload
