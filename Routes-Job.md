@@ -56,22 +56,17 @@ Récupération de tout les jobs.
 ```json
 [
 {
-"jobId": "2",
-"title": "titlejob",
-"description": "pon job"
-},
+   "jod_id":2,
+   "company":"company",
+   "title":"titlejob",
+   "create_date":"2018-01-15 22:22:22"},
 {
-"jobId": "3",
-"title": "nouveau job",
-"description": "nouvelle description"
-},
-{
-"jobId": "4",
-"title": "nouveau job",
-"description": "nouvelle description"
-},
-...
-]
+   "jod_id":3,
+   "company":"company",
+   "title":"nouveau job",
+   "create_date":"2018-01-16 19:57:36"},
+   ...
+}]
 
 # [GET]/{id}
 
