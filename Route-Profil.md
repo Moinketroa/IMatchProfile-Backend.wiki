@@ -1,4 +1,4 @@
-Location : [URL-server]/api/profil
+Location : [URL-server]/api/profil/{id}
 
 # [POST] //Accessible Users
 
@@ -34,18 +34,18 @@ Fournit un nouveau token
  "visibility": true
 },
 {
-"experience_id", "integer");
-"title", "string");
-"description", "string");
-"startDate", "Date");
-"endDate", "Date");
-"company", "string");
+"experience_id": "integer");
+"title": "string");
+"description": "string");
+"startDate": "Date");
+"endDate": "Date");
+"company": "string");
 },
 {
-"training_id","integer");
-"title", "string");
-"description", "string");
-"startDate", "Date");
-"endDate", "Date");
-"institute", "string");
+"training_id":"integer");
+"title": "string");
+"description": "string");
+"startDate": "Date");
+"endDate": "Date");
+"institute": "string");
 }
