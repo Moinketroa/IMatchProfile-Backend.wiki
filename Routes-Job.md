@@ -51,38 +51,24 @@ Récupération de tout les jobs.
 
 ## Request
 
-### Payload
-
-```json
-{
-}
-```
-
 ## Response
 
 ```json
 [
 {
-"jobId": "Integer",
-"recruiter": {
-"recruteurId": "Integer",
-"description": "String",
-"user":{"photoUrl":"String","firstname":"String","role":"String","user_id":Integer,"sub_user_id":Integer,"email":"String","lastname":"String"},
-"company": "String"
-},
-"title": "String",
-"description": "String"
+"jobId": "2",
+"title": "titlejob",
+"description": "pon job"
 },
 {
-"jobId": "Integer",
-"recruiter": {
-"recruteurId": "Integer",
-"description": "String",
-"user":{"photoUrl":"String","firstname":"String","role":"String","user_id":Integer,"sub_user_id":Integer,"email":"String","lastname":"String"},
-"company": "String"
+"jobId": "3",
+"title": "nouveau job",
+"description": "nouvelle description"
 },
-"title": "String",
-"description": "String"
+{
+"jobId": "4",
+"title": "nouveau job",
+"description": "nouvelle description"
 },
 ...
 ]
