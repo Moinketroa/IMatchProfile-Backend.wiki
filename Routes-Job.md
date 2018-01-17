@@ -44,3 +44,45 @@ Token manquant ou expiré regarder le champ error dans la réponse
 ### 403 Forbidden
 
 Non autorisé si l'utilisateur n'est pas recruteur
+
+# [GET]
+
+Ajout d'une offre de recrutement
+
+## Request
+
+### Payload
+
+```json
+{
+}
+```
+
+## Response
+
+```json
+[
+{
+"jobId": "2",
+"recruiter": {
+"recruteurId": "1",
+"description": "descr",
+"user":{"photoUrl":"http://google.com","firstname":"recruteur","role":"R","user_id":44,"sub_user_id":1,"email":"recru@recru.re","lastname":"recruteur"},
+"company": "company"
+},
+"title": "titlejob",
+"description": "pon job"
+},
+{
+"jobId": "3",
+"recruiter": {
+"recruteurId": "1",
+"description": "descr",
+"user":{"photoUrl":"http://google.com","firstname":"recruteur","role":"R","user_id":44,"sub_user_id":1,"email":"recru@recru.re","lastname":"recruteur"},
+"company": "company"
+},
+"title": "nouveau job",
+"description": "nouvelle description"
+},
+...
+]
