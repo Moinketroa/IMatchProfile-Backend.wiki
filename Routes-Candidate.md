@@ -141,6 +141,7 @@ Fournit un nouveau token
     },
     "token": "tokenstring"
 }
+```
 
 ### 401 Unauthorized 
 
