@@ -45,29 +45,44 @@ Token mauvais, manquant ou expiré. Regarder le champ error dans la réponse
 
 Non autorisé si l'utilisateur n'est pas recruteur
 
-# [GET]
+# [GET] //Accessible visiteur
 
 Récupération de tout les jobs.
 
 ## Request
 
+### Header (Optional)
+
+```
+ Authorization = "Bearer token"
+```
+
 ## Response
 
+### 200 OK
+
+Le nouveau token n'est disponible que si un token valide a été fournit dans les headers
+
 ```json
-[
 {
-   "jod_id":2,
-   "company":"company",
-   "title":"titlejob",
-   "create_date":"2018-01-15 22:22:22"},
-{
-   "jod_id":3,
-   "company":"company",
-   "title":"nouveau job",
-   "create_date":"2018-01-16 19:57:36"},
-   ...
-}]
+    "jobs": [
+        {
+            "jod_id": 2,
+            "company": "string",
+            "title": "string",
+            "create_date": "2018-01-15 22:22:22"
+        },
+        {
+            "jod_id": 3,
+            "company": "string",
+            "title": "string",
+            "create_date": "2018-01-16 19:57:36"
+        }
+    ],
+    "token": "stringToken"
+}
 ```
+
 # [GET]/{id} //Non accessible visiteur
 
 Récupération d'un job.
