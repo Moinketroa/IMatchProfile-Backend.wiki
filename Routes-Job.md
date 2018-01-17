@@ -47,7 +47,7 @@ Non autorisé si l'utilisateur n'est pas recruteur
 
 # [GET]
 
-Ajout d'une offre de recrutement
+Récupération de tout les jobs.
 
 ## Request
 
@@ -85,4 +85,35 @@ Ajout d'une offre de recrutement
 "description": "String"
 },
 ...
+]
+
+# [GET]/{id}
+
+Récupération d'un job.
+
+## Request
+
+### Payload
+
+```json
+{
+   "id":Integer
+}
+```
+
+## Response
+
+```json
+[
+{
+"jobId": "ID",
+"recruiter": {
+"recruteurId": "Integer",
+"description": "String",
+"user":{"photoUrl":"String","firstname":"String","role":"String","user_id":Integer,"sub_user_id":Integer,"email":"String","lastname":"String"},
+"company": "String"
+},
+"title": "String",
+"description": "String"
+}
 ]
