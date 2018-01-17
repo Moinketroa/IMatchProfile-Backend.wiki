@@ -96,7 +96,7 @@ Récupération d'un job.
 			  "recruiter_id": 1,
 			  "email": "string-emailFormat",
 			  "lastname": "string"
-		    },
+		},
 		"jod_id": 2,
 		"company": "string",
 	    "title": "string",
