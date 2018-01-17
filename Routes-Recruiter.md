@@ -76,14 +76,12 @@ Fournit un nouveau token
             {
                 "jod_id": 3,
                 "description": "string",
-                "recruiter_id": 1,
                 "title": "string",
                 "create_date": "2018-01-16 19:57:36"
             },
             {
                 "jod_id": 12,
                 "description": "string",
-                "recruiter_id": 1,
                 "title": "string",
                 "create_date": "2018-01-16 21:06:09"
             }
