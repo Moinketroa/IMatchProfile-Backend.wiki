@@ -46,3 +46,98 @@ Erreur dans le payload
 ### 412 Precondition Failed
 
 Email déjà pris
+
+# [GET] /me
+
+Consultation de mon profil candidat
+
+## Request
+
+### Header
+
+```
+ Authorization = "Bearer token"
+```
+
+## Response
+
+### 200 OK
+
+Fournit un nouveau token
+
+```json
+{
+    "candidate": {
+        "candidate_id": 33,
+        "firstname": "string",
+        "lastname": "string",
+        "visibility": true,
+        "user_id": 45,
+        "company": "string",
+        "email": "string-emailFormat",
+        "description": "string",
+        "title": "string",
+        "photoUrl": "string-urlFormat",
+        "trainings": [
+            {
+                "end_date": "2018-01-18 12:02:13",
+                "training_id": 1,
+                "description": "string",
+                "institute": "string",
+                "title": "string",
+                "start_date": "2018-01-18 12:02:13"
+            },
+            {
+                "end_date": "2018-01-18 12:02:13",
+                "training_id": 2,
+                "description": "string",
+                "institute": "string",
+                "title": "string",
+                "start_date": "2018-01-18 12:02:13"
+            }
+        ],
+        "experiences": [
+            {
+                "experience_id": 1,
+                "end_date": "2018-01-18 12:02:13",
+                "description": "string",
+                "company": "string",
+                "title": "string",
+                "start_date": "2018-01-18 12:02:13"
+            },
+            {
+                "experience_id": 2,
+                "end_date": "2018-01-18 12:02:13",
+                "description": "string",
+                "company": "string",
+                "title": "string",
+                "start_date": "2018-01-18 12:02:13"
+            }
+        ],
+        "skills": [
+            {
+                "skill_id": 2,
+                "title": "PLIC"
+            },
+            {
+                "skill_id": 1,
+                "title": "JAVA"
+            },
+            {
+                "skill_id": 3,
+                "title": "MYSQL"
+            }
+        ],
+        "medias": [
+            {
+                "path": "string-urlFormat",
+                "media_id": 2
+            },
+            {
+                "path": "string-urlFormat",
+                "media_id": 1
+            }
+        ]
+    },
+    "token": "tokenstring"
+}
