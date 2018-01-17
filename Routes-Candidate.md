@@ -47,7 +47,7 @@ Erreur dans le payload
 
 Email déjà pris
 
-# [GET] /me
+# [GET] /me //Non accessible visiteur
 
 Consultation de mon profil candidat
 
@@ -117,15 +117,15 @@ Fournit un nouveau token
         "skills": [
             {
                 "skill_id": 2,
-                "title": "PLIC"
+                "title": "string"
             },
             {
                 "skill_id": 1,
-                "title": "JAVA"
+                "title": "string"
             },
             {
                 "skill_id": 3,
-                "title": "MYSQL"
+                "title": "string"
             }
         ],
         "medias": [
@@ -141,3 +141,11 @@ Fournit un nouveau token
     },
     "token": "tokenstring"
 }
+
+### 401 Unauthorized 
+
+Token mauvais, manquant ou expiré. Regarder le champ error dans la réponse
+
+### 403 Forbidden
+
+Non autorisé si l'utilisateur n'est pas candidat
