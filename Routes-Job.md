@@ -99,6 +99,8 @@ Récupération d'un job.
 
 ### 200 OK
 
+Fournit un nouveau token
+
 ```json
 {
 	"job": {
