@@ -50,6 +50,46 @@ Erreur dans le payload
 
 Email déjà pris
 
+# [GET] //Accessible visiteur
+
+Récupération de tout les candidats.
+
+## Request
+
+### Header (Optional)
+
+```
+ Authorization = "Bearer token"
+```
+
+## Response
+
+### 200 OK
+
+Le nouveau token n'est disponible que si un token valide a été fournit dans les headers
+
+```json
+{
+    "candidates": [
+        {
+            "candidate_id": 9,
+            "photoUrl": "string-urlFormat",
+            "firstname": "string",
+            "title": "string",
+            "lastname": "string"
+        },
+        {
+            "candidate_id": 10,
+            "photoUrl": "string-urlFormat",
+            "firstname": "string",
+            "title": "string",
+            "lastname": "string"
+        }
+    ],
+    "token": "string"
+}
+```
+
 # [GET] /me //Non accessible visiteur
 
 Consultation de mon profil candidat
