@@ -20,6 +20,8 @@ Ajout d'une offre de recrutement
 
 ### 201 Created
 
+Fournit un nouveau token
+
 ```json
 {
     "job": {
