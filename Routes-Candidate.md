@@ -26,16 +26,19 @@ Fournit un nouveau token
 
 ```json
 {
- "user_id": 12,
- "lastname": "string", 
- "firstname": "string",     
- "email": "string-emailFormat",
- "photoUrl": "string-urlFormat",
- "candidate_id": 45,
- "description": "",
- "title": "",
- "company": "",
- "visibility": true
+ "user": {
+  "user_id": 12,
+  "lastname": "string", 
+  "firstname": "string",     
+  "email": "string-emailFormat",
+  "photoUrl": "string-urlFormat",
+  "candidate_id": 45,
+  "description": "",
+  "title": "",
+  "company": "",
+  "visibility": true
+ },
+ "token": "stringToken"
 }
 ```
 
