@@ -42,6 +42,10 @@ Mon profil modérateur - [/me](https://github.com/Moinketroa/IMatchProfile-Backe
 
 ## [Login](https://github.com/Moinketroa/IMatchProfile-Backend/wiki/Routes-Login)
 
+### POST
+
+Authentification - [/](https://github.com/Moinketroa/IMatchProfile-Backend/wiki/Routes-Login#post)
+
 ## [Job](https://github.com/Moinketroa/IMatchProfile-Backend/wiki/Routes-Job)
 
 
