@@ -15,14 +15,14 @@ Dans tout les cas, un code d'erreur 500 peut être possible.
 
 ### GET
 
-[/me](https://github.com/Moinketroa/IMatchProfile-Backend/wiki/Routes-Candidate#get-me)  
-[/{id}](https://github.com/Moinketroa/IMatchProfile-Backend/wiki/Routes-Candidate#get-id)  
-[/{pagenumber}/{entitiesperpage}](https://github.com/Moinketroa/IMatchProfile-Backend/wiki/Routes-Candidate#get-pagenumberentitiesperpage)  
-[/search/{title}/{pagenumber}/{entitiesperpage}](https://github.com/Moinketroa/IMatchProfile-Backend/wiki/Routes-Candidate#get-searchtitlepagenumberentitiesperpage)  
+Mon profil candidat - [/me](https://github.com/Moinketroa/IMatchProfile-Backend/wiki/Routes-Candidate#get-me)  
+Consulter un candidat - [/{id}](https://github.com/Moinketroa/IMatchProfile-Backend/wiki/Routes-Candidate#get-id)  
+Consulter les candidats - [/{pagenumber}/{entitiesperpage}](https://github.com/Moinketroa/IMatchProfile-Backend/wiki/Routes-Candidate#get-pagenumberentitiesperpage)  
+Rechercher des candidats - [/search/{title}/{pagenumber}/{entitiesperpage}](https://github.com/Moinketroa/IMatchProfile-Backend/wiki/Routes-Candidate#get-searchtitlepagenumberentitiesperpage)  
 
 ### POST
 
-[/](https://github.com/Moinketroa/IMatchProfile-Backend/wiki/Routes-Candidate#post)
+Inscription Candidat - [/](https://github.com/Moinketroa/IMatchProfile-Backend/wiki/Routes-Candidate#post)
 
 ## [Recruiter](https://github.com/Moinketroa/IMatchProfile-Backend/wiki/Routes-Recruiter)
 
