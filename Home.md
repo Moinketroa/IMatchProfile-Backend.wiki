@@ -26,6 +26,14 @@ Inscription Candidat - [/](https://github.com/Moinketroa/IMatchProfile-Backend/w
 
 ## [Recruiter](https://github.com/Moinketroa/IMatchProfile-Backend/wiki/Routes-Recruiter)
 
+### GET
+
+Mon profil recruteur - [/me](https://github.com/Moinketroa/IMatchProfile-Backend/wiki/Routes-Recruiter#get-me)  
+
+### POST
+
+Inscription Recruteur - [/](https://github.com/Moinketroa/IMatchProfile-Backend/wiki/Routes-Recruiter#post)
+
 ## [Moderator](https://github.com/Moinketroa/IMatchProfile-Backend/wiki/Routes-Moderator)
 
 ## [Login](https://github.com/Moinketroa/IMatchProfile-Backend/wiki/Routes-Login)
