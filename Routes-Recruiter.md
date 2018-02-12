@@ -1,49 +1,8 @@
 Location : [URL-server]/api/recruiters
 
-# [POST]
+# [GET] /me
 
-Inscription Recruteur : Ajout d'un recruteur
-
-## Request
-
-### Payload
-
-```json
-{
- "lastname": "string", 
- "firstname": "string",     
- "email": "string-emailFormat",
- "password": "string",
- "photoUrl": "string-urlFormat"
-}
-```
-
-## Response
-
-### 201 Created
-
-```json
-{
- "user_id": 12,
- "lastname": "string", 
- "firstname": "string",     
- "email": "string-emailFormat",
- "photoUrl": "string-urlFormat",
- "recruiter_id": 45,
- "description": "",
- "company": ""
-}
-```
-
-### 400 Bad Request
-
-Erreur dans le payload
-
-### 412 Precondition Failed
-
-Email déjà pris
-
-# [GET] /me //Non accessible visiteur
+_**Non accessible visiteur**_
 
 Consultation de mon profil recruteur
 
@@ -58,8 +17,6 @@ Consultation de mon profil recruteur
 ## Response
 
 ### 200 OK
-
-Fournit un nouveau token
 
 ```json
 {
@@ -98,3 +55,57 @@ Token mauvais, manquant ou expiré. Regarder le champ error dans la réponse
 ### 403 Forbidden
 
 Non autorisé si l'utilisateur n'est pas recruteur
+
+
+
+
+# [POST]
+
+_**Accessible visiteur**_
+
+Inscription Recruteur
+
+## Request
+
+### Payload
+
+```json
+{
+	"lastname": "string", 
+	"firstname": "string",     
+	"email": "string-emailFormat",
+	"password": "string",
+	"photoUrl": "string-urlFormat"
+}
+```
+
+## Response
+
+### 201 Created
+
+Fournit un nouveau token
+
+```json
+{
+	"user": {
+		"user_id": 12,
+		"lastname": "string", 
+		"firstname": "string",     
+		"email": "string-emailFormat",
+		"photoUrl": "string-urlFormat",
+		"role": "R",
+		"recruiter_id": 45,
+		"description": "",
+		"company": ""
+	},
+	"token": "stringToken"
+}
+```
+
+### 400 Bad Request
+
+Erreur dans le payload
+
+### 412 Precondition Failed
+
+Email déjà pris
