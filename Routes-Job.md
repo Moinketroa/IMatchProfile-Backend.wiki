@@ -1,91 +1,8 @@
 Location : [URL-server]/api/jobs
 
-# [POST] //Non accessible visiteur
+# [GET]/{id}
 
-Ajout d'une offre de recrutement
-
-## Request
-
-### Payload
-
-```json
-{
- "token": "string", 
- "title": "string",     
- "description": "string"
-}
-```
-
-## Response
-
-### 201 Created
-
-Fournit un nouveau token
-
-```json
-{
-    "job": {
-        "jod_id": 9,
-        "description": "string",
-        "recruiter_id": 1,
-        "title": "string",
-        "create_date": "2018-01-16 19:21:26.382"
-    },
-    "token": "string"
-}
-```
-
-### 400 Bad Request
-
-Erreur dans le payload
-
-### 401 Unauthorized
-
-Token mauvais, manquant ou expiré. Regarder le champ error dans la réponse
-
-### 403 Forbidden
-
-Non autorisé si l'utilisateur n'est pas recruteur
-
-# [GET] //Accessible visiteur
-
-Récupération de tout les jobs.
-
-## Request
-
-### Header (Optional)
-
-```
- Authorization = "Bearer token"
-```
-
-## Response
-
-### 200 OK
-
-Le nouveau token n'est disponible que si un token valide a été fournit dans les headers
-
-```json
-{
-    "jobs": [
-        {
-            "jod_id": 2,
-            "company": "string",
-            "title": "string",
-            "create_date": "2018-01-15 22:22:22"
-        },
-        {
-            "jod_id": 3,
-            "company": "string",
-            "title": "string",
-            "create_date": "2018-01-16 19:57:36"
-        }
-    ],
-    "token": "stringToken"
-}
-```
-
-# [GET]/{id} //Non accessible visiteur
+_**Non accessible visiteur**_
 
 Récupération d'un job.
 
@@ -100,8 +17,6 @@ Récupération d'un job.
 ## Response
 
 ### 200 OK
-
-Fournit un nouveau token
 
 ```json
 {
@@ -126,10 +41,6 @@ Fournit un nouveau token
 }
 ```
 
-### 204 No Content
-
-Job non trouvé
-
 ### 400 Bad Request
 
 Erreur dans l'url
@@ -142,27 +53,178 @@ Token mauvais, manquant ou expiré. Regarder le champ error dans la réponse
 
 Non autorisé si l'utilisateur n'est pas candidat
 
-# [POST]/edit //Non accessible visiteur
+### 404 Not Found
 
-Editer une offre de recrutement
+Job non trouvé
 
-## Request
 
-### Payload
 
-```json
-{
- "job_id": "integer", 
- "title": "string",     
- "description": "string"
-}
-```
+# [GET] /{pagenumber}/{entitiesperpage}
+
+_**Non accessible visiteur**_
+
+Récupération des jobs, par système de pagination.
 
 ## Response
 
 ### 200 OK
 
-Fournit un nouveau token
+Le nouveau token n'est disponible que si un token valide a été fournit dans la requête.
+
+```json
+{
+    "jobs": [
+        {
+            "jod_id": 2,
+            "company": "string",
+            "title": "string",
+            "create_date": "2018-01-15 22:22:22"
+        },
+        {
+            "jod_id": 3,
+            "company": "string",
+            "title": "string",
+            "create_date": "2018-01-16 19:57:36"
+        }
+    ],
+    "token": "stringToken"
+}
+```
+
+### 204 No Content
+
+Pas d'offre pour la page voulue
+
+### 400 Bad Request
+
+Mauvais paramètre dans l'URL
+
+
+
+
+
+
+
+# [GET] /search/{title}/{pagenumber}/{entitiesperpage}
+
+_**Accessible visiteur**_
+
+Recherche d'offres, par titre et par système de pagination
+
+## Response 
+
+### 200 OK
+
+Le nouveau token n'est disponible que si un token valide a été fournit dans la requête.
+
+```json
+{
+    "jobs": [
+        {
+            "jod_id": 2,
+            "company": "string",
+            "title": "string",
+            "create_date": "2018-01-15 22:22:22"
+        },
+        {
+            "jod_id": 3,
+            "company": "string",
+            "title": "string",
+            "create_date": "2018-01-16 19:57:36"
+        }
+    ],
+    "token": "stringToken"
+}
+```
+
+### 204 No Content
+
+Pas d'offre pour la page voulue
+
+### 400 Bad Request
+
+Mauvais paramètre dans l'URL
+
+
+
+
+
+
+
+# [GET] /recent/{pagenumber}/{entitiesperpage}
+
+_**Accessible visiteur**_
+
+Recupération des dernières offres, par système de pagination
+
+## Response 
+
+### 200 OK
+
+Le nouveau token n'est disponible que si un token valide a été fournit dans la requête.
+
+```json
+{
+    "jobs": [
+        {
+            "jod_id": 2,
+            "company": "string",
+            "title": "string",
+            "create_date": "2018-01-15 22:22:22"
+        },
+        {
+            "jod_id": 3,
+            "company": "string",
+            "title": "string",
+            "create_date": "2018-01-16 19:57:36"
+        }
+    ],
+    "token": "stringToken"
+}
+```
+
+### 204 No Content
+
+Pas d'offre pour la page voulue
+
+### 400 Bad Request
+
+Mauvais paramètre dans l'URL
+
+
+
+
+
+
+
+
+
+# [POST] 
+
+_**Non accessible visiteur**_
+
+Ajout d'une offre de recrutement
+
+## Request
+
+### Header
+
+```
+ Authorization = "Bearer token"
+```
+
+### Payload
+
+```json
+{
+	"title": "string",     
+	"description": "string"
+}
+```
+
+## Response
+
+### 201 Created
 
 ```json
 {
@@ -188,3 +250,69 @@ Token mauvais, manquant ou expiré. Regarder le champ error dans la réponse
 ### 403 Forbidden
 
 Non autorisé si l'utilisateur n'est pas recruteur
+
+
+
+
+
+
+
+
+
+
+
+# [PUT]
+
+_**Non accessible visiteur**_
+
+Editer une offre de recrutement
+
+## Request
+
+### Header
+
+```
+ Authorization = "Bearer token"
+```
+
+### Payload
+
+```json
+{
+ "title": "string",     
+ "description": "string"
+}
+```
+
+## Response
+
+### 200 OK
+
+```json
+{
+    "job": {
+        "jod_id": 9,
+        "description": "string",
+        "recruiter_id": 1,
+        "title": "string",
+        "create_date": "2018-01-16 19:21:26.382"
+    },
+    "token": "string"
+}
+```
+
+### 400 Bad Request
+
+Erreur dans le payload
+
+### 401 Unauthorized
+
+Token mauvais, manquant ou expiré. Regarder le champ error dans la réponse
+
+### 403 Forbidden
+
+Non autorisé si l'utilisateur n'est pas recruteur
+
+### 404 Not Found
+
+Offre non trouvée
