@@ -53,7 +53,7 @@ Authentification - [/](https://github.com/Moinketroa/IMatchProfile-Backend/wiki/
 Consulter une offre - [/{id}](https://github.com/Moinketroa/IMatchProfile-Backend/wiki/Routes-Job#getid)  
 Consulter les offres - [/{pagenumber}/{entitiesperpage}](https://github.com/Moinketroa/IMatchProfile-Backend/wiki/Routes-Job#get-pagenumberentitiesperpage)  
 Rechercher une offre - [/search/{title}/{pagenumber}/{entitiesperpage}](https://github.com/Moinketroa/IMatchProfile-Backend/wiki/Routes-Job#get-searchtitlepagenumberentitiesperpage)  
-Consulter les offres récentes [/recent/{pagenumber}/{entitiesperpage}](https://github.com/Moinketroa/IMatchProfile-Backend/wiki/Routes-Job#get-recentpagenumberentitiesperpage)  
+Consulter les offres récentes - [/recent/{pagenumber}/{entitiesperpage}](https://github.com/Moinketroa/IMatchProfile-Backend/wiki/Routes-Job#get-recentpagenumberentitiesperpage)  
 
 ### POST
 
