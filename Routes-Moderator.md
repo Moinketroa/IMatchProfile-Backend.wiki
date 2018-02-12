@@ -1,6 +1,8 @@
 Location : [URL-server]/api/moderators
 
-# [GET] /me //Non accessible visiteur
+# [GET] /me 
+
+_**Non accessible visiteur**_
 
 Consultation de mon profil modérateur
 
@@ -15,8 +17,6 @@ Consultation de mon profil modérateur
 ## Response
 
 ### 200 OK
-
-Fournit un nouveau token
 
 ```json
 {
