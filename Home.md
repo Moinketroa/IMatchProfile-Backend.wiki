@@ -13,6 +13,17 @@ Dans tout les cas, un code d'erreur 500 peut être possible.
 
 ## [Candidate](https://github.com/Moinketroa/IMatchProfile-Backend/wiki/Routes-Candidate)
 
+### GET
+
+[/me](https://github.com/Moinketroa/IMatchProfile-Backend/wiki/Routes-Candidate#get-me)  
+[/{id}](https://github.com/Moinketroa/IMatchProfile-Backend/wiki/Routes-Candidate#get-id)  
+[/{pagenumber}/{entitiesperpage}](https://github.com/Moinketroa/IMatchProfile-Backend/wiki/Routes-Candidate#get-pagenumberentitiesperpage)  
+[/search/{title}/{pagenumber}/{entitiesperpage}](https://github.com/Moinketroa/IMatchProfile-Backend/wiki/Routes-Candidate#get-searchtitlepagenumberentitiesperpage)  
+
+### POST
+
+[/](https://github.com/Moinketroa/IMatchProfile-Backend/wiki/Routes-Candidate#post)
+
 ## [Recruiter](https://github.com/Moinketroa/IMatchProfile-Backend/wiki/Routes-Recruiter)
 
 ## [Moderator](https://github.com/Moinketroa/IMatchProfile-Backend/wiki/Routes-Moderator)
