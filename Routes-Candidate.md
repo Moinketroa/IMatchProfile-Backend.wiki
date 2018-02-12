@@ -227,6 +227,8 @@ Consultation des candidats, par système de pagination
 
 ### 200 OK
 
+Retourne un token si un token valide a été fournit dans la requête
+
 ```json
 {
     "candidates": [
@@ -252,7 +254,7 @@ Consultation des candidats, par système de pagination
             "lastname": "string"
         }
     ],
-    "token": "tokenstring" //si un token valide a été fournit dans la requête
+    "token": "tokenstring"
 }
 ```
 
@@ -276,6 +278,8 @@ Recherche de candidats, par titre et par système de pagination
 
 ### 200 OK
 
+Retourne un token si un token valide a été fournit dans la requête
+
 ```json
 {
     "candidates": [
@@ -301,7 +305,7 @@ Recherche de candidats, par titre et par système de pagination
             "lastname": "string"
         }
     ],
-    "token": "tokenstring" //si un token valide a été fournit dans la requête
+    "token": "tokenstring"
 }
 ```
 
