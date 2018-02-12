@@ -1,1 +1,26 @@
-Welcome to the IMatchProfile-Backend wiki!
+# Généralités sur les routes
+
+Toutes les routes rafraîchissent le token fournit dans l'entête de la requête (sauf mention contraire).  
+Certaines routes auront besoin obligatoirement d'un token car ne sont pas accessibles pour le visiteur.
+
+Le wiki propose une documentation pour chaque route avec le format du payload requis (si la route n'est pas en GET).
+Le code de retour associé est précisé avec le format du corps de la réponse.
+Un code 204 est possible dans certaines routes.
+Il décrit aussi les codes d'erreur possibles avec une brève description. L'erreur est détaillée dans le corps de la réponse.  
+Dans tout les cas, un code d'erreur 500 peut être possible.
+
+# Table des routes
+
+## [Candidate](https://github.com/Moinketroa/IMatchProfile-Backend/wiki/Routes-Candidate)
+
+## [Recruiter](https://github.com/Moinketroa/IMatchProfile-Backend/wiki/Routes-Recruiter)
+
+## [Moderator](https://github.com/Moinketroa/IMatchProfile-Backend/wiki/Routes-Moderator)
+
+## [Login](https://github.com/Moinketroa/IMatchProfile-Backend/wiki/Routes-Login)
+
+## [Job](https://github.com/Moinketroa/IMatchProfile-Backend/wiki/Routes-Job)
+
+
+
+
