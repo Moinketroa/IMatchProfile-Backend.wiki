@@ -202,10 +202,6 @@ Consultation d'un profil candidat
 }
 ```
 
-### 204 No Content
-
-L'id ne correspond pas à un candidat existant
-
 ### 400 Bad Request
 
 Mauvais paramètre dans l'URL
@@ -214,7 +210,9 @@ Mauvais paramètre dans l'URL
 
 Token mauvais, manquant ou expiré. Regarder le champ error dans la réponse
 
+### 404 Not Found
 
+L'id ne correspond pas à un candidat existant
 
 
 # [GET] /{pagenumber}/{entitiesperpage}
