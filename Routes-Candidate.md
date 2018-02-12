@@ -353,6 +353,7 @@ Fournit un nouveau token
 		"firstname": "string",     
 		"email": "string-emailFormat",
 		"photoUrl": "string-urlFormat",
+                "role": "C"
 		"candidate_id": 45,
 		"description": "",
 		"title": "",
