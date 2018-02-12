@@ -36,6 +36,10 @@ Inscription Recruteur - [/](https://github.com/Moinketroa/IMatchProfile-Backend/
 
 ## [Moderator](https://github.com/Moinketroa/IMatchProfile-Backend/wiki/Routes-Moderator)
 
+### GET
+
+Mon profil modérateur - [/me](https://github.com/Moinketroa/IMatchProfile-Backend/wiki/Routes-Moderator#get-me)
+
 ## [Login](https://github.com/Moinketroa/IMatchProfile-Backend/wiki/Routes-Login)
 
 ## [Job](https://github.com/Moinketroa/IMatchProfile-Backend/wiki/Routes-Job)
