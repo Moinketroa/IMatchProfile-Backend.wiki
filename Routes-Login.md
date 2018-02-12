@@ -10,8 +10,8 @@ Connexion
 
 ```json
 {
- "email": "string-emailFormat",
- "password": "string"
+	"email": "string-emailFormat",
+	"password": "string"
 }
 ```
 
@@ -21,16 +21,16 @@ Connexion
 
 ```json
 {
- "token": "string",
- "user": {
-    "user_id": 27,
-    "firstname": "string",
-    "lastname": "string",
-    "email": "string-emailFormat",
-    "photoUrl": "string-urlFormat",
-    "role": "C/M/R",
-    "sub_user_id": 21
- }
+	"token": "string",
+	"user": {
+		"user_id": 27,
+		"firstname": "string",
+		"lastname": "string",
+		"email": "string-emailFormat",
+		"photoUrl": "string-urlFormat",
+		"role": "C/M/R",
+		"sub_user_id": 21
+	}
 }
 ```
 
