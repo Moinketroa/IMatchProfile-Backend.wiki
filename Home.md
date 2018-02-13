@@ -71,7 +71,7 @@ Ajouter un média à mon compte - [/](https://github.com/Moinketroa/IMatchProfil
 
 ### DELETE
 
-Supprimer un média à mon compte - [/{id}]()
+Supprimer un média à mon compte - [/{id}](https://github.com/Moinketroa/IMatchProfile-Backend/wiki/Routes-Media#delete-id)
 
 ## [File](https://github.com/Moinketroa/IMatchProfile-Backend/wiki/Routes-File)
 
