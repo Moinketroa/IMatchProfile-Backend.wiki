@@ -2,7 +2,7 @@ Location : [URL-server]/api/skills
 
 #  [POST] /1
 
-_Non accessible visiteur_
+_Ajouter une compétence_
 
 ## Request : 
 
@@ -26,7 +26,7 @@ Location : [URL-server]/api/skills/2
 
 #  [POST]  /2
 
-_Non accessible visiteur_
+_Supprimer une compétence_
 
 ## Request : 
 
@@ -39,12 +39,12 @@ _Non accessible visiteur_
   ```json
   {
     "candidate": {
-        "candidate_id": id,
+        "candidate_id": "candidate_id",
         "photoUrl": "string",
         "firstname": "string",
         "role": "string",
         "visibility": boolean,
-        "user_id": id,
+        "user_id": "user_id",
         "description": "string",
         "company": "string",
         "title": "string",
