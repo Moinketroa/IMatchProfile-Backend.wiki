@@ -1,6 +1,6 @@
 Location : [URL-server]/api/skills
 
-# ## [POST]
+[POST]
 
 ***
 
