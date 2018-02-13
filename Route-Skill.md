@@ -43,7 +43,7 @@ _Supprimer une compétence_
         "photoUrl": "string",
         "firstname": "string",
         "role": "string",
-        "visibility": boolean,
+        "visibility": "boolean",
         "user_id": "user_id",
         "description": "string",
         "company": "string",
