@@ -42,6 +42,7 @@ Le payload est constitué de maximum 3 descriptions de fichiers à emporter
 
 ### 201 Created
 
+```json
 {
     "medias": [
         {
