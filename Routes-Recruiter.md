@@ -69,6 +69,10 @@ Inscription Recruteur
 
 ### Payload
 
+2 format de payload sont acceptés
+
+Ci-dessous, le payload avec une photo de profil externe
+
 ```json
 {
 	"lastname": "string", 
@@ -76,6 +80,22 @@ Inscription Recruteur
 	"email": "string-emailFormat",
 	"password": "string",
 	"photoUrl": "string-urlFormat"
+}
+```
+
+Ci-dessous, le payload pour importer une photo de profil
+
+```json
+{
+	"lastname": "string", 
+	"firstname": "string",     
+	"email": "string-emailFormat",
+	"password": "string",
+	"avatar": {
+		"filename": "string",
+		"filetype": "image/png|image/jpeg",
+		"value": "string-base64Format"
+	}
 }
 ```
 
