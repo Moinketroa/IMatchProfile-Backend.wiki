@@ -12,10 +12,10 @@ _Non accessible visiteur_
 ###  ` Authorization = "Bearer {token}"`
 
 ## Response:
-## >  {
-## >      "skill": {
-## >         "skill_id": skill_id,
-## >          "title": "name_skill"
-## >      },
-## >      "token": "token"
-## >  }
+## `  {
+##       "skill": {
+##          "skill_id": skill_id,
+##           "title": "name_skill"
+##       },
+##       "token": "token"
+##   } `
