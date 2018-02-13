@@ -1,5 +1,8 @@
+Location : [URL-server]/api/skills
 
+# ## [POST]
 
+***
 
 {
     "skill": {
