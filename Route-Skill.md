@@ -9,13 +9,15 @@ _Non accessible visiteur_
 ***
 
 ### Header:
-###  ` Authorization = "Bearer {token}"`
+###  ``` Authorization = "Bearer {token}"```
 
 ## Response:
-## `  {
-##       "skill": {
-##          "skill_id": skill_id,
-##           "title": "name_skill"
-##       },
-##       "token": "token"
-##   } `
+  ```json
+    {
+       "skill": {
+          "skill_id": skill_id,
+         "title": "name_skill"
+       },
+      "token": "token"
+   } 
+  ```
