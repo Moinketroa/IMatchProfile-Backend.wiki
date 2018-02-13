@@ -6,7 +6,6 @@ _Non accessible visiteur_
 
 ## Request : 
 
-***
 
 ### Header:
   ``` Authorization = "Bearer {token}"```
