@@ -261,7 +261,7 @@ Non autorisé si l'utilisateur n'est pas recruteur
 
 
 
-# [PUT]
+# [PUT] /{id}
 
 _**Non accessible visiteur**_
 
