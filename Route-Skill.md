@@ -1,9 +1,17 @@
 Location : [URL-server]/api/skills
 
-[POST]
+#  [POST]
+
+_Non accessible visiteur_
+
+## Request : 
 
 ***
 
+### Header:
+` Authorization = "Bearer {token}"`
+
+## Response:
 {
     "skill": {
         "skill_id": skill_id,
