@@ -29,7 +29,6 @@ _Ajouter une compétence_
 }
   ```
 
-Location : [URL-server]/api/skills/2
 
 #  [POST] /2
 
