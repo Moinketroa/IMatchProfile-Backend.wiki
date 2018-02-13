@@ -9,7 +9,7 @@ _Non accessible visiteur_
 ***
 
 ### Header:
-###  ``` Authorization = "Bearer {token}"```
+  ``` Authorization = "Bearer {token}"```
 
 ## Response:
 ### 201 Created
