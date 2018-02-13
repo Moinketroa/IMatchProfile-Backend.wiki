@@ -63,5 +63,12 @@ Créer une offre - [/](https://github.com/Moinketroa/IMatchProfile-Backend/wiki/
 
 Modifier une offre - [/](https://github.com/Moinketroa/IMatchProfile-Backend/wiki/Routes-Job#put)
 
+## [Media](https://github.com/Moinketroa/IMatchProfile-Backend/wiki/Routes-Media)
 
+### POST
 
+Ajouter un média à mon compte - [/](https://github.com/Moinketroa/IMatchProfile-Backend/wiki/Routes-Media#post)
+
+### DELETE
+
+Supprimer un média à mon compte - [/{id}]()
