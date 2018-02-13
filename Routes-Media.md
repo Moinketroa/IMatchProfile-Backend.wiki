@@ -74,3 +74,43 @@ Token mauvais, manquant ou expiré. Regarder le champ error dans la réponse
 
 Non autorisé si l'utilisateur n'est pas candidat
 
+
+
+
+# [DELETE] /{id}
+
+_**Non accessible visiteur**_
+
+Supprimer un média de mon profil
+
+## Request
+
+### Header
+
+```
+ Authorization = "Bearer {token}"
+```
+
+## Response 
+
+### 200 OK
+
+```json
+
+{
+    "token": "tokenstring"
+}
+
+```
+
+### 400 Bad Request
+
+Mauvais format du paramètre de l'URL
+
+### 401 Unauthorized 
+
+Token mauvais, manquant ou expiré. Regarder le champ error dans la réponse
+
+### 403 Forbidden
+
+Non autorisé si l'utilisateur n'est pas candidat ou si il n'est pas propriétaire de la ressource
