@@ -5,7 +5,14 @@ Location : [URL-server]/api/skills
 _Ajouter une compétence_
 
 ## Request : 
+ ```json
+{
+	"candidate_id":"candidate_id" ,
+	"skill": "skillname"
 
+}
+
+``` 
 
 ### Header:
   ``` Authorization = "Bearer {token}"```
@@ -13,13 +20,13 @@ _Ajouter une compétence_
 ## Response:
 ### 201 Created
   ```json
-    {
-       "skill": {
-          "skill_id": "skill_id",
-         "title": "name_skill"
-       },
-      "token": "token"
-   } 
+   {
+    "skill": {
+        "skill_id": "skill_id",
+        "title": "skilltitle"
+    },
+    "token": "token"
+}
   ```
 
 Location : [URL-server]/api/skills/2
@@ -29,7 +36,15 @@ Location : [URL-server]/api/skills/2
 _Supprimer une compétence_
 
 ## Request : 
+ 
+ ```json
+{
+	"candidate_id":"candidate_id" ,
+	"skill_id": "skill_id"
 
+}
+
+``` 
 
 ### Header:
   ``` Authorization = "Bearer {token}"```
