@@ -99,3 +99,7 @@ Ajouter une compétence - [/](https://github.com/Moinketroa/IMatchProfile-Backen
 
 ### DELETE
 Supprimer une compétence -[/{job_id}/{skill_id}](https://github.com/Moinketroa/IMatchProfile-Backend/wiki/Route-Needs#delete-job_idskill_id)
+
+## [Trainings](https://github.com/Moinketroa/IMatchProfile-Backend/wiki/Route-Trainings)
+### POST
+Ajouter une formation- [/](https://github.com/Moinketroa/IMatchProfile-Backend/wiki/Route-Trainings#post)
