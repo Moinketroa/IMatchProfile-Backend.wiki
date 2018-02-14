@@ -1,4 +1,4 @@
-Location : [URL-server]/api/skills
+Location : [URL-server]/api/masters
 
 #  [POST] /1
 
