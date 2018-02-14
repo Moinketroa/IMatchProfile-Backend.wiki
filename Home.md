@@ -88,6 +88,6 @@ Candidater à une offre - [/{jobID}](https://github.com/Moinketroa/IMatchProfile
 
  ## [Masters](https://github.com/Moinketroa/IMatchProfile-Backend/wiki/Route-Masters)
 ### POST
-Ajouter une compétence - [/1](https://github.com/Moinketroa/IMatchProfile-Backend/wiki/Route-Skill#post-1) 
+Ajouter une compétence - [/1](https://github.com/Moinketroa/IMatchProfile-Backend/wiki/Route-Masters#post-1) 
 
-Supprimer une compétence - [/2](https://github.com/Moinketroa/IMatchProfile-Backend/wiki/Route-Skill#post-2) 
+Supprimer une compétence - [/2](https://github.com/Moinketroa/IMatchProfile-Backend/wiki/Route-Masters#post-2) 
