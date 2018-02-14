@@ -86,7 +86,7 @@ Consulter un média de candidat - [/upload/{filename}](https://github.com/Moinke
 
 Candidater à une offre - [/{jobID}](https://github.com/Moinketroa/IMatchProfile-Backend/wiki/Routes-Apply#post-jobid) 
 
- ## [Skills](https://github.com/Moinketroa/IMatchProfile-Backend/wiki/Route-Skill)
+ ## [Masters](https://github.com/Moinketroa/IMatchProfile-Backend/wiki/Route-Masters)
 ### POST
 Ajouter une compétence - [/1](https://github.com/Moinketroa/IMatchProfile-Backend/wiki/Route-Skill#post-1) 
 
