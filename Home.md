@@ -88,6 +88,14 @@ Candidater à une offre - [/{jobID}](https://github.com/Moinketroa/IMatchProfile
 
  ## [Masters](https://github.com/Moinketroa/IMatchProfile-Backend/wiki/Route-Masters)
 ### POST
-Ajouter une compétence - [/1](https://github.com/Moinketroa/IMatchProfile-Backend/wiki/Route-Masters#post-1) 
+Ajouter une compétence - [/1](https://github.com/Moinketroa/IMatchProfile-Backend/wiki/Route-Masters#post) 
 
-Supprimer une compétence - [/2](https://github.com/Moinketroa/IMatchProfile-Backend/wiki/Route-Masters#post-2) 
+### DELETE
+Supprimer une compétence -[/{skill_id}] (https://github.com/Moinketroa/IMatchProfile-Backend/wiki/Route-Masters#delete-job_idskill_id)
+
+## [Needs](https://github.com/Moinketroa/IMatchProfile-Backend/wiki/Route-Needs)
+### POST
+Ajouter une compétence - [/] (https://github.com/Moinketroa/IMatchProfile-Backend/wiki/Route-Needs#post)
+
+### DELETE
+Supprimer une compétence -[/{job_id}/{skill_id}] (https://github.com/Moinketroa/IMatchProfile-Backend/wiki/Route-Needs#delete-job_idskill_id)
