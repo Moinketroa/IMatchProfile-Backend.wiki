@@ -84,10 +84,12 @@ Consultation de mon profil candidat
         "medias": [
             {
                 "path": "string-urlFormat",
+		"filename": "string",
                 "media_id": 2
             },
             {
                 "path": "string-urlFormat",
+		"filename": "string",
                 "media_id": 1
             }
         ]
@@ -190,10 +192,12 @@ Consultation d'un profil candidat
         "medias": [
             {
                 "path": "string-urlFormat",
+		"filename": "string",
                 "media_id": 2
             },
             {
                 "path": "string-urlFormat",
+		"filename": "string",
                 "media_id": 1
             }
         ]
