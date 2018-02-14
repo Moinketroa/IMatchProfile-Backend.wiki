@@ -1,1 +1,39 @@
-ok
+Location : [URL-server]/api/trainings
+
+#  [POST] 
+
+_Ajouter une formation
+
+## Request : 
+ ```json
+ {
+                "end_date": "yyyy-MM",
+               
+                "description": "string",
+                "institute": "string",
+                "title": "string",
+                "start_date": "yyyy-MM"
+            }
+
+``` 
+
+### Header:
+  ``` Authorization = "Bearer {token}"```
+
+## Response:
+### 201 Created
+  ```json
+  {
+    "training": {
+        "endDate": "string",
+        "training_id": "idtraining",
+        "description": "string",
+        "institute": "string",
+        "title": "string",
+        "startDate": "string"
+    },
+    "token": "token"
+}
+  ```
+
+
