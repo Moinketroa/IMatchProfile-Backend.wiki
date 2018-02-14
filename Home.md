@@ -103,3 +103,6 @@ Supprimer une compétence -[/{job_id}/{skill_id}](https://github.com/Moinketroa/
 ## [Trainings](https://github.com/Moinketroa/IMatchProfile-Backend/wiki/Route-Trainings)
 ### POST
 Ajouter une formation- [/](https://github.com/Moinketroa/IMatchProfile-Backend/wiki/Route-Trainings#post)
+
+### DELETE 
+Supprimer une formation- [/{training_id}](https://github.com/Moinketroa/IMatchProfile-Backend/wiki/Route-Trainings#delete-training_id)
