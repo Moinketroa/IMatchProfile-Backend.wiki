@@ -1,6 +1,6 @@
 Location : [URL-server]/api/masters
 
-#  [POST] /1
+#  [POST] 
 
 _Ajouter une compétence_
 
@@ -30,18 +30,10 @@ _Ajouter une compétence_
   ```
 
 
-#  [POST] /2
+#  [DELETE] {skill_id}
 
 _Supprimer une compétence_
 
-## Request : 
- 
- ```json
-{
-	"candidate_id":"candidate_id" ,
-	"skill_id": "skill_id"
-
-}
 
 ``` 
 
