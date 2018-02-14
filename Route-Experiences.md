@@ -7,11 +7,11 @@ _Ajouter une Experience
 ## Request : 
  ```json
 {
-    "title": "pepito",
-    "description": "pepito de la pepito de ta race",
-    "company": "pppppeeeeeeeepito",
-    "startDate":"2018-12",
-    "endDate": "2016-1"
+    "title": "title",
+    "description": "description",
+    "company": "company",
+    "startDate":"yyyy-mm",
+    "endDate": "yyyy-mm"
 
 }
 
@@ -25,14 +25,14 @@ _Ajouter une Experience
   ```json
 {
     "experience": {
-        "experience_id": 2,
+        "experience_id": experience_id,
         "endDate": "Mon Feb 01 14:59:08 CET 2016",
-        "description": "pepito de la pepito de ta race",
-        "company": "pppppeeeeeeeepito",
-        "title": "pepito",
+        "description": "description",
+        "company": "company",
+        "title": "title",
         "startDate": "Tue Jan 01 14:59:08 CET 2019"
     },
-    "token": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJ1c2VyX2lkIjoyOCwiZXhwIjoxNTE4NjE4NTQ4fQ.jXuKq_qBIbosI7apGwpHQLCAJQpMR2Vp52wy4Y_KLT8"
+    "token": "token"
 }
   ```
 
@@ -63,11 +63,11 @@ _Editer une experience_
 ## Request : 
  ```json
 {
-    "title": "pepito",
-    "description": "pepito de la pepito de ta race",
-    "company": "pppppeeeeeeeepito",
-    "startDate":"2018-12",
-    "endDate": "2016-1"
+    "title": "title",
+    "description": "description",
+    "company": "company",
+    "startDate":"yyyy-mm",
+    "endDate": "yyyy-mm"
 
 }
 
@@ -81,13 +81,13 @@ _Editer une experience_
   ```json
 {
     "experience": {
-        "experience_id": 2,
+        "experience_id": experience_id,
         "endDate": "Mon Feb 01 14:59:08 CET 2016",
-        "description": "pepito de la pepito de ta race",
-        "company": "pppppeeeeeeeepito",
-        "title": "pepito",
+        "description": "description",
+        "company": "company",
+        "title": "title",
         "startDate": "Tue Jan 01 14:59:08 CET 2019"
     },
-    "token": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJ1c2VyX2lkIjoyOCwiZXhwIjoxNTE4NjE4NTQ4fQ.jXuKq_qBIbosI7apGwpHQLCAJQpMR2Vp52wy4Y_KLT8"
+    "token": "token"
 }
   ```
