@@ -47,14 +47,17 @@ Le payload est constitué de maximum 3 descriptions de fichiers à emporter
     "medias": [
         {
             "path": "string-urlFormat",
+	    "filename": "string",
             "media_id": 4
         },
         {
             "path": "string-urlFormat",
+	    "filename": "string",
             "media_id": 5
         },
         {
             "path": "string-urlFormat",
+	    "filename": "string",
             "media_id": 6
         }
     ],
