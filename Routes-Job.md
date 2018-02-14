@@ -33,9 +33,10 @@ Récupération d'un job.
 		},
 		"jod_id": 2,
 		"company": "string",
-	    "title": "string",
-	    "description": "string",
- 	    "create_date": "2018-01-15 22:22:22"
+	        "title": "string",
+	        "description": "string",
+                "has_applied": false,
+ 	        "create_date": "2018-01-15 22:22:22"
 	},
 	"token": "stringToken"
 }
