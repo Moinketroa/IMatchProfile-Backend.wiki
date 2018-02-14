@@ -36,4 +36,28 @@ _Ajouter une formation
 }
   ```
 
+#  [DELETE] {training_id} 
+
+Supprimer une formation
+
+
+### Header:
+  ``` Authorization = "Bearer {token}"```
+
+## Response:
+### 201 Created
+  ```json
+  {
+    "training": {
+        "endDate": "string",
+        "training_id": "idtraining",
+        "description": "string",
+        "institute": "string",
+        "title": "string",
+        "startDate": "string"
+    },
+    "token": "token"
+}
+  ```
+
 
