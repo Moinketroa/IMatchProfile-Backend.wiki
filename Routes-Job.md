@@ -282,7 +282,7 @@ Editer une offre de recrutement
 {
  "title": "string",     
  "description": "string",
- "visibility": "true"
+ "visibility": true
 }
 ```
 
@@ -297,6 +297,7 @@ Editer une offre de recrutement
         "description": "string",
         "recruiter_id": 1,
         "title": "string",
+        "visibility": true,
         "create_date": "2018-01-16 19:21:26.382"
     },
     "token": "string"
