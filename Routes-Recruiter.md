@@ -157,7 +157,7 @@ Ci-dessous, le payload avec une photo de profil externe
  "email": "string-emailFormat",
  "photoUrl": "string-urlFormat",
  "description": "string",
- "company": "string",
+ "company": "string"
 }
 ```
 
@@ -172,9 +172,9 @@ Ci-dessous, le payload pour importer une photo de profil
 	"filename": "string",
 	"filetype": "image/png|image/jpeg",
 	"value": "string-base64Format"
- }
+ },
  "description": "string",
- "company": "string",
+ "company": "string"
 }
 ```
 
