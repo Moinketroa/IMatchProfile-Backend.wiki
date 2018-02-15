@@ -397,7 +397,7 @@ Email déjà pris
 
 _**Non accessible visiteur**_
 
-Editer les informations basic d'un utilisateur
+Editer les informations basic d'un candidat
 
 ## Request
 
