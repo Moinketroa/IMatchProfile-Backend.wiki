@@ -2,18 +2,17 @@ Location : [URL-server]/api/trainings
 
 #  [POST] 
 
-_Ajouter une formation
+_Ajouter une formation_
 
 ## Request : 
  ```json
- {
-                "end_date": "yyyy-MM",
-               
-                "description": "string",
-                "institute": "string",
-                "title": "string",
-                "start_date": "yyyy-MM"
-            }
+{
+          "end_date": "yyyy-MM",
+          "description": "string",
+          "institute": "string",
+          "title": "string",
+          "start_date": "yyyy-MM"
+}
 
 ``` 
 
@@ -33,7 +32,7 @@ _Ajouter une formation
         "startDate": "string"
     },
     "token": "token"
-}
+  }
   ```
 
 #  [DELETE] {training_id} 
@@ -47,15 +46,7 @@ Supprimer une formation
 ## Response:
 ### 201 Created
   ```json
-  {
-    "training": {
-        "endDate": "string",
-        "training_id": "idtraining",
-        "description": "string",
-        "institute": "string",
-        "title": "string",
-        "startDate": "string"
-    },
+{
     "token": "token"
 }
   ```
