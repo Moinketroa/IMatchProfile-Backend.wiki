@@ -281,7 +281,8 @@ Editer une offre de recrutement
 ```json
 {
  "title": "string",     
- "description": "string"
+ "description": "string",
+ "visibility": "true"
 }
 ```
 
