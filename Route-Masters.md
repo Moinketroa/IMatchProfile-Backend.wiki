@@ -9,7 +9,6 @@ _Ajouter une compétence_
 {
 	"candidate_id":"candidate_id" ,
 	"skill": "skillname"
-
 }
 
 ``` 
