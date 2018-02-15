@@ -413,8 +413,8 @@ Editer les informations basic d'un utilisateur
 {
  "lastname": "string", 
  "firstname": "string",     
- "email": "string",
- "photoUrl": "string",
+ "email": "string-emailFormat",
+ "photoUrl": "string-urlFormat",
  "title": "string",
  "description": "string",
  "company": "string",
