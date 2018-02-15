@@ -2,14 +2,13 @@ Location : [URL-server]/api/needs
 
 #  [POST] 
 
-_Ajouter une compétence_
+_Ajouter une compétence (pour une offre)_
 
 ## Request : 
  ```json
 {
-	"job_id":"candidate_id" ,
+	"job_id": "job_id",
 	"skill": "skillname"
-
 }
 
 ``` 
@@ -33,7 +32,7 @@ _Ajouter une compétence_
 
 #  [DELETE] {job_id}/{skill_id}
 
-_Supprimer une compétence_
+_Supprimer une compétence (pour une offre)_
 
 
 ### Header:
@@ -43,14 +42,7 @@ _Supprimer une compétence_
 ## Response:
 ### 201 Created
   ```json
- {
-    "candidate": {
-        "jod_id": "job_id",
-        "description": "string",
-        "recruiter_id": "recruiter_id",
-        "title": "string",
-        "create_date": "2018-03-19 08:00:00"
-    },
+{
     "token": "token"
 }
 ```
