@@ -12,19 +12,11 @@ Consulter une photo de profil
 
 Retourne l'image associé au nom précisé
 
-# [GET] /upload/{filename}
+# [GET] /upload/{filename}/{token}
 
 _**Non accessible visiteur**_
 
 Consulter un media importé
-
-## Request
-
-### Header
-
-```
- Authorization = "Bearer {token}"
-```
 
 ## Response
 
