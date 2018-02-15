@@ -129,3 +129,59 @@ Erreur dans le payload
 ### 412 Precondition Failed
 
 Email déjà pris
+
+# [PUT] /{id}
+
+_**Non accessible visiteur**_
+
+Editer les informations basic d'un recruteur
+
+## Request
+
+### Header
+
+```
+ Authorization = "Bearer token"
+```
+
+### Payload
+
+```json
+{
+ "lastname": "string", 
+ "firstname": "string",     
+ "email": "string-emailFormat",
+ "photoUrl": "string-urlFormat",
+ "description": "string",
+ "company": "string",
+}
+```
+
+## Response
+
+### 200 OK
+
+```json
+{
+	"recruiter": {
+		"user_id": 12,
+		"lastname": "string", 
+		"firstname": "string",     
+		"email": "string-emailFormat",
+		"photoUrl": "string-urlFormat",
+		"role": "R",
+		"recruiter_id": 45,
+		"description": "",
+		"company": ""
+	},
+	"token": "stringToken"
+}
+```
+
+### 400 Bad Request
+
+Erreur dans le payload
+
+### 401 Unauthorized
+
+Token mauvais, manquant ou expiré. Regarder le champ error dans la réponse
