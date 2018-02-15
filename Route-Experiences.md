@@ -26,11 +26,11 @@ _Ajouter une Experience
 {
     "experience": {
         "experience_id": 15,
-        "endDate": "Mon Feb 01 14:59:08 CET 2016",
+        "endDate": "2018-01-18 12:02:13",
         "description": "description",
         "company": "company",
         "title": "title",
-        "startDate": "Tue Jan 01 14:59:08 CET 2019"
+        "startDate": "2018-01-18 12:02:13"
     },
     "token": "token"
 }
@@ -80,11 +80,11 @@ _Editer une experience_
 {
     "experience": {
         "experience_id": 13,
-        "endDate": "Mon Feb 01 14:59:08 CET 2016",
+        "endDate": "2018-01-18 12:02:13",
         "description": "description",
         "company": "company",
         "title": "title",
-        "startDate": "Tue Jan 01 14:59:08 CET 2019"
+        "startDate": "2018-01-18 12:02:13"
     },
     "token": "token"
 }
