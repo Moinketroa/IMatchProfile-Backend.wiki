@@ -78,7 +78,7 @@ Supprimer un média à mon compte - [/{id}](https://github.com/Moinketroa/IMatch
 ### GET
 
 Consulter une photo de profil - [/avatar/{filename}](https://github.com/Moinketroa/IMatchProfile-Backend/wiki/Routes-File#get-avatarfilename)  
-Consulter un média de candidat - [/upload/{filename}](https://github.com/Moinketroa/IMatchProfile-Backend/wiki/Routes-File#get-uploadfilename)
+Consulter un média de candidat - [/upload/{filename}/{token}](https://github.com/Moinketroa/IMatchProfile-Backend/wiki/Routes-File#get-uploadfilenametoken)
 
 ## [Apply](https://github.com/Moinketroa/IMatchProfile-Backend/wiki/Routes-Apply)
 
