@@ -56,7 +56,7 @@ Token mauvais, manquant ou expiré. Regarder le champ error dans la réponse
 
 _**Non accessible visiteur**_
 
-Editer les informations basic d'un utilisateur
+Editer le mot de passe d'un utilisateur
 
 ## Request
 
