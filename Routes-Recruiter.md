@@ -130,7 +130,7 @@ Erreur dans le payload
 
 Email déjà pris
 
-# [PUT] /{id}
+# [PUT]
 
 _**Non accessible visiteur**_
 
@@ -146,12 +146,33 @@ Editer les informations basic d'un recruteur
 
 ### Payload
 
+2 format de payload sont acceptés
+
+Ci-dessous, le payload avec une photo de profil externe
+
 ```json
 {
  "lastname": "string", 
  "firstname": "string",     
  "email": "string-emailFormat",
  "photoUrl": "string-urlFormat",
+ "description": "string",
+ "company": "string",
+}
+```
+
+Ci-dessous, le payload pour importer une photo de profil
+
+```json
+{
+ "lastname": "string", 
+ "firstname": "string",     
+ "email": "string-emailFormat",
+ "avatar": {
+	"filename": "string",
+	"filetype": "image/png|image/jpeg",
+	"value": "string-base64Format"
+ }
  "description": "string",
  "company": "string",
 }
