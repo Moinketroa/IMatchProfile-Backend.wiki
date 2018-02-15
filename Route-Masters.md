@@ -2,7 +2,7 @@ Location : [URL-server]/api/masters
 
 #  [POST] 
 
-_Ajouter une compétence_
+_Ajouter une compétence (pour un candidat)_
 
 ## Request : 
  ```json
@@ -31,7 +31,7 @@ _Ajouter une compétence_
 
 #  [DELETE] {skill_id}
 
-_Supprimer une compétence_
+_Supprimer une compétence (pour un candidat)_
 
 ### Header:
   ``` Authorization = "Bearer {token}"```
