@@ -7,7 +7,7 @@ _Ajouter une compétence (pour une offre)_
 ## Request : 
  ```json
 {
-	"job_id": "job_id",
+	"job_id": 13,
 	"skill": "skillname"
 }
 
