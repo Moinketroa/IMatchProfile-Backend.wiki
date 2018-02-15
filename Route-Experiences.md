@@ -25,7 +25,7 @@ _Ajouter une Experience
   ```json
 {
     "experience": {
-        "experience_id": experience_id,
+        "experience_id": 15,
         "endDate": "Mon Feb 01 14:59:08 CET 2016",
         "description": "description",
         "company": "company",
@@ -40,9 +40,7 @@ _Ajouter une Experience
 #  [DELETE] {experience_id}
 
 _Supprimer une experience_
-
-
-``` 
+ 
 
 ### Header:
   ``` Authorization = "Bearer {token}"```
@@ -81,7 +79,7 @@ _Editer une experience_
   ```json
 {
     "experience": {
-        "experience_id": experience_id,
+        "experience_id": 13,
         "endDate": "Mon Feb 01 14:59:08 CET 2016",
         "description": "description",
         "company": "company",
