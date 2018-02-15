@@ -7,7 +7,6 @@ _Ajouter une compétence (pour un candidat)_
 ## Request : 
  ```json
 {
-	"candidate_id":"candidate_id" ,
 	"skill": "skillname"
 }
 
