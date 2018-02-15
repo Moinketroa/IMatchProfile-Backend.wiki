@@ -34,9 +34,6 @@ _Ajouter une compétence_
 
 _Supprimer une compétence_
 
-
-``` 
-
 ### Header:
   ``` Authorization = "Bearer {token}"```
 
@@ -44,19 +41,6 @@ _Supprimer une compétence_
 ### 201 Created
   ```json
   {
-    "candidate": {
-        "candidate_id": "candidate_id",
-        "photoUrl": "string",
-        "firstname": "string",
-        "role": "string",
-        "visibility": "boolean",
-        "user_id": "user_id",
-        "description": "string",
-        "company": "string",
-        "title": "string",
-        "email": "mailformat",
-        "lastname": "string"
-    },
     "token": "token"
-}
+  }
 ```
