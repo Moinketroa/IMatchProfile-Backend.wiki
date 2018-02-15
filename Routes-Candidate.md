@@ -393,7 +393,7 @@ Erreur dans le payload
 Email déjà pris
 
 
-# [PUT] /{id}
+# [PUT]
 
 _**Non accessible visiteur**_
 
@@ -409,6 +409,10 @@ Editer les informations basic d'un candidat
 
 ### Payload
 
+2 format de payload sont acceptés
+
+Ci-dessous, le payload avec une photo de profil externe
+
 ```json
 {
  "lastname": "string", 
@@ -421,6 +425,26 @@ Editer les informations basic d'un candidat
  "visibility": true,
 }
 ```
+
+Ci-dessous, le payload pour importer une photo de profil
+
+```json
+{
+ "lastname": "string", 
+ "firstname": "string",     
+ "email": "string-emailFormat",
+ "avatar": {
+	"filename": "string",
+	"filetype": "image/png|image/jpeg",
+	"value": "string-base64Format"
+ },
+ "title": "string",
+ "description": "string",
+ "company": "string",
+ "visibility": true,
+}
+```
+
 
 ## Response
 
