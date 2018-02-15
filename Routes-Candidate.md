@@ -428,7 +428,7 @@ Editer les informations basic d'un utilisateur
 
 ```json
 {
-	"user": {
+	"candidate": {
 		"user_id": 12,
 		"lastname": "string", 
 		"firstname": "string",     
