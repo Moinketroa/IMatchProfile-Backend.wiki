@@ -75,7 +75,7 @@ Recevoir les candidats postulant à une offre
 
 ## Response
 
-### 201 Created
+### 200 Ok
 
 ```json
 {
