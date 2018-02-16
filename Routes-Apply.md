@@ -58,3 +58,51 @@ Non autorisé si l'utilisateur n'est pas candidat
 ### 412 Precondition Failed
 
 Si le candidat a déjà candidaté, l'action ne peut aboutir
+
+# [GET] /candidate/{jobID}
+
+_**Non accessible visiteur et candidat**_
+
+Recevoir les candidats postulant à une offre
+
+## Request
+
+### Header
+
+```
+ Authorization = "Bearer {token}"
+```
+
+## Response
+
+### 201 Created
+
+```json
+{
+    "candidates": [
+        {
+            "candidate_id": 19,
+            "photoUrl": "string-urlFormat",
+            "firstname": "string",
+            "title": "string",
+            "lastname": "string"
+        },
+        {
+            "candidate_id": 20,
+            "photoUrl": "string-urlFormat",
+            "firstname": "string",
+            "title": "string",
+            "lastname": "string"
+        },
+        {
+            "candidate_id": 21,
+            "photoUrl": "string-urlFormat",
+            "firstname": "string",
+            "title": "string",
+            "lastname": "string"
+        }
+    ],
+    "token": "tokenstring"
+}
+```
+
