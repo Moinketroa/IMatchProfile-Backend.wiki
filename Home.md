@@ -106,3 +106,6 @@ Ajouter une formation- [/](https://github.com/Moinketroa/IMatchProfile-Backend/w
 
 ### DELETE 
 Supprimer une formation- [/{training_id}](https://github.com/Moinketroa/IMatchProfile-Backend/wiki/Route-Trainings#delete-training_id)
+
+### PUT
+Supprimer une formation- [/{training_id}](https://github.com/Moinketroa/IMatchProfile-Backend/wiki/Route-Trainings#put-training_id)
