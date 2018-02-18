@@ -12,81 +12,186 @@ _Ajouter une compétence (pour un candidat)_
 ## Response:
 ### 201 Created
   ```json
-  {
-    "candidate": {
-        "candidate_id": 33,
+  [
+    {
         "firstname": "string",
-        "lastname": "string",
+        "role": "C",
         "visibility": true,
-        "user_id": 45,
-        "company": "string",
-        "email": "string-emailFormat",
-        "description": "string",
-        "title": "string",
-        "photoUrl": "string-urlFormat",
         "trainings": [
             {
-                "end_date": "2018-01-18 12:02:13",
-                "training_id": 1,
+                "end_date": "date",
+                "training_id": "id",
                 "description": "string",
                 "institute": "string",
                 "title": "string",
-                "start_date": "2018-01-18 12:02:13"
-            },
-            {
-                "end_date": "2018-01-18 12:02:13",
-                "training_id": 2,
-                "description": "string",
-                "institute": "string",
-                "title": "string",
-                "start_date": "2018-01-18 12:02:13"
+                "start_date": "date"
             }
         ],
+        "description": "",
+        "title": "",
         "experiences": [
             {
-                "experience_id": 1,
-                "end_date": "2018-01-18 12:02:13",
+                "experience_id": "id",
+                "end_date": "date",
                 "description": "string",
                 "company": "string",
                 "title": "string",
-                "start_date": "2018-01-18 12:02:13"
-            },
-            {
-                "experience_id": 2,
-                "end_date": "2018-01-18 12:02:13",
-                "description": "string",
-                "company": "string",
-                "title": "string",
-                "start_date": "2018-01-18 12:02:13"
+                "start_date": "date"
             }
         ],
+        "lastname": "string",
+        "candidate_id": "id,
         "skills": [
             {
-                "skill_id": 2,
+                "skill_id": "id",
                 "title": "string"
             },
             {
-                "skill_id": 1,
-                "title": "string"
-            },
-            {
-                "skill_id": 3,
+                "skill_id": "id",
                 "title": "string"
             }
         ],
-        "medias": [
+        "photoUrl": "string",
+        "medias": [],
+        "user_id": "id",
+        "company": "string",
+        "email": "string"
+    },
+  
+    {
+        "firstname": "string",
+        "role": "C",
+        "visibility": true,
+        "trainings": [
             {
-                "path": "string-urlFormat",
-		"filename": "string",
-                "media_id": 2
+                "end_date": "date",
+                "training_id": "id",
+                "description": "string",
+                "institute": "string",
+                "title": "string",
+                "start_date": "date"
+            }
+        ],
+        "description": "",
+        "title": "",
+        "experiences": [
+            {
+                "experience_id": "id",
+                "end_date": "date",
+                "description": "string",
+                "company": "string",
+                "title": "string",
+                "start_date": "date"
+            }
+        ],
+        "lastname": "string",
+        "candidate_id": "id,
+        "skills": [
+            {
+                "skill_id": "id",
+                "title": "string"
             },
             {
-                "path": "string-urlFormat",
-		"filename": "string",
-                "media_id": 1
+                "skill_id": "id",
+                "title": "string"
             }
-        ]
+        ],
+        "photoUrl": "string",
+        "medias": [],
+        "user_id": "id",
+        "company": "string",
+        "email": "string"
     },
-    "token": "tokenstring"
-}
+   
+    {
+        "firstname": "string",
+        "role": "C",
+        "visibility": true,
+        "trainings": [
+            {
+                "end_date": "date",
+                "training_id": "id",
+                "description": "string",
+                "institute": "string",
+                "title": "string",
+                "start_date": "date"
+            }
+        ],
+        "description": "",
+        "title": "",
+        "experiences": [
+            {
+                "experience_id": "id",
+                "end_date": "date",
+                "description": "string",
+                "company": "string",
+                "title": "string",
+                "start_date": "date"
+            }
+        ],
+        "lastname": "string",
+        "candidate_id": "id,
+        "skills": [
+            {
+                "skill_id": "id",
+                "title": "string"
+            },
+            {
+                "skill_id": "id",
+                "title": "string"
+            }
+        ],
+        "photoUrl": "string",
+        "medias": [],
+        "user_id": "id",
+        "company": "string",
+        "email": "string"
+    },
+   
+    {
+        "firstname": "string",
+        "role": "C",
+        "visibility": true,
+        "trainings": [
+            {
+                "end_date": "date",
+                "training_id": "id",
+                "description": "string",
+                "institute": "string",
+                "title": "string",
+                "start_date": "date"
+            }
+        ],
+        "description": "",
+        "title": "",
+        "experiences": [
+            {
+                "experience_id": "id",
+                "end_date": "date",
+                "description": "string",
+                "company": "string",
+                "title": "string",
+                "start_date": "date"
+            }
+        ],
+        "lastname": "string",
+        "candidate_id": "id,
+        "skills": [
+            {
+                "skill_id": "id",
+                "title": "string"
+            },
+            {
+                "skill_id": "id",
+                "title": "string"
+            }
+        ],
+        "photoUrl": "string",
+        "medias": [],
+        "user_id": "id",
+        "company": "string",
+        "email": "string"
+    }
+   
+]
   ```
