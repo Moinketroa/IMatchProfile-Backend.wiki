@@ -113,4 +113,4 @@ Modifier une formation- [/{training_id}](https://github.com/Moinketroa/IMatchPro
 ## [Matching](https://github.com/Moinketroa/IMatchProfile-Backend/wiki/Route-Matching)
 ### GET
 
-Recuperer les candidats répondant à une offre - [/{job_id}](https://github.com/Moinketroa/IMatchProfile-Backend/wiki/Routes-Matching#job_id) 
+Recuperer les candidats répondant à une offre - [/{job_id}](https://github.com/Moinketroa/IMatchProfile-Backend/wiki/Routes-Matching#get-job_id) 
