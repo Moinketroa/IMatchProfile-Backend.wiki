@@ -109,3 +109,8 @@ Supprimer une formation- [/{training_id}](https://github.com/Moinketroa/IMatchPr
 
 ### PUT
 Modifier une formation- [/{training_id}](https://github.com/Moinketroa/IMatchProfile-Backend/wiki/Route-Trainings#put-training_id)
+
+## [Matching](https://github.com/Moinketroa/IMatchProfile-Backend/wiki/Route-Matching)
+### GET
+
+Recuperer les candidats répondant à une offre - [/{job_id}](https://github.com/Moinketroa/IMatchProfile-Backend/wiki/Routes-Matching#job_id) 
