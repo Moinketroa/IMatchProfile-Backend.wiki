@@ -2,7 +2,7 @@ Location : [URL-server]/api/matching
 
 #  [GET] /job_id
 
-_Ajouter une compétence (pour un candidat)_
+-Matching Job with Candidates-
 
 
 
