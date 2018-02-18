@@ -40,7 +40,7 @@ _Ajouter une compétence (pour un candidat)_
             }
         ],
         "lastname": "string",
-        "candidate_id": "id,
+        "candidate_id": "id",
         "skills": [
             {
                 "skill_id": "id",
@@ -85,7 +85,7 @@ _Ajouter une compétence (pour un candidat)_
             }
         ],
         "lastname": "string",
-        "candidate_id": "id,
+        "candidate_id": "id",
         "skills": [
             {
                 "skill_id": "id",
@@ -130,7 +130,7 @@ _Ajouter une compétence (pour un candidat)_
             }
         ],
         "lastname": "string",
-        "candidate_id": "id,
+        "candidate_id": "id",
         "skills": [
             {
                 "skill_id": "id",
@@ -175,7 +175,7 @@ _Ajouter une compétence (pour un candidat)_
             }
         ],
         "lastname": "string",
-        "candidate_id": "id,
+        "candidate_id": "id",
         "skills": [
             {
                 "skill_id": "id",
