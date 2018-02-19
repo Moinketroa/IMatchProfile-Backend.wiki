@@ -195,3 +195,34 @@ Location : [URL-server]/api/matching
    
 ]
   ```
+#  [GET] 
+
+-Matching Candidates with Job-
+
+
+
+### Header:
+  ``` Authorization = "Bearer {token}"```
+
+## Response:
+### 201 Created
+  ```json
+    [
+    {
+        "visibility": "bool",
+        "jod_id": "id",
+        "description": "String",
+        "recruiter_id": "id",
+        "title": "string",
+        "create_date": "date"
+    },
+    {
+        "visibility": "bool",
+        "jod_id": "id",
+        "description": "String",
+        "recruiter_id": "id",
+        "title": "string",
+        "create_date": "date"
+    }
+]
+```
