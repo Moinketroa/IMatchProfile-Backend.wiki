@@ -20,7 +20,23 @@ Récupération d'un job.
 
 ```json
 {
-	"job": {
+    "job": {
+         "needs": [
+            {
+                "skill_id": 3,
+                "title": "string"
+            },
+            {
+                "skill_id": 2,
+                "title": "string"
+            },
+            {
+                "skill_id": 7,
+                "title": "string"
+            }
+        ],
+        "visibility": true,
+        "jod_id": 1,
 		"recuiter": {
 			  "photoUrl": "string-urlFormat",
 			  "firstname": "string",
@@ -31,7 +47,6 @@ Récupération d'un job.
 			  "email": "string-emailFormat",
 			  "lastname": "string"
 		},
-		"jod_id": 2,
 		"company": "string",
 	        "title": "string",
 	        "description": "string",
