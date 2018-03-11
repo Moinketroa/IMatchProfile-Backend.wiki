@@ -22,17 +22,17 @@ Le payload est constitué de maximum 3 descriptions de fichiers à emporter
 [
 	{
 		"filename": "string",
-		"filetype": "image/png|image/jpeg",
+		"filetype": "image/png|image/jpeg|application/pdf",
 		"value": "string-base64Format"
 	},
 	{
 		"filename": "string",
-		"filetype": "image/png|image/jpeg",
+		"filetype": "image/png|image/jpeg|application/pdf",
 		"value": "string-base64Format"
 	},
 	{
 		"filename": "string",
-		"filetype": "image/png|image/jpeg",
+		"filetype": "image/png|image/jpeg|application/pdf",
 		"value": "string-base64Format"
 	}
 ]
